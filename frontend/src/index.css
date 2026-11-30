@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+    background-color: #FFFDF7;
+    color: #2D1510;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Playfair Display", "Noto Serif Devanagari", Georgia, serif;
+  }
+}
+
+.gold-border-frame {
+  border: 1px solid rgba(201, 154, 53, 0.45);
+  box-shadow: 0 12px 32px -12px rgba(59, 7, 20, 0.12);
+}
+
+.traditional-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.traditional-divider::before,
+.traditional-divider::after {
+  content: "";
+  height: 1px;
+  width: 3.5rem;
+  background: linear-gradient(90deg, transparent, #C99A35, transparent);
+}
